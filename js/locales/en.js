@@ -198,7 +198,7 @@ window.LMI_LOCALES.en = {
   "chart.curveDyn": "Q_{dyn}",
   "chart.workPtGross": "({r} m, {q} t)",
   "chart.workPtNet": "({r} m, {q} t)",
-  "formulas.standards": "FNP 461 · POTEE 903n · GOST 22827-2020 · GOST 32575.5-2022 · GOST 1451-77 · PUE-7 · RF Decree 160",
+  "formulas.standards": "FNP 461 · POTEE 903n · GOST 22827-2020 · GOST 32575.2-2022 · GOST 1451-77 · PUE-7 · RF Decree 160",
   "f1.head": "1. Actual Load Radius",
   "f1.sym": "R",
   "f1.formula": "R = L · cos(α) − a_{0} + ΔR + ΔR_{θ} + ΔR_{ψ}",
