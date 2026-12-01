@@ -1210,8 +1210,8 @@ function runPhysicsModel(dtSec) {
   const boomCgY = h0 + boomCgFrac * state.L * sinAlpha;
   const boomCgWorldX = boomCgX * cosTheta + boomCgY * sinTheta;
 
-  // Rated capacity Q_allow, load moment M_load, and LMI utilization K (GOST 32575.5-2022)
-  // Допустимая грузоподъёмность Q_доп, грузовой момент M_гр и коэффициент загрузки K_з (ГОСТ 32575.5-2022)
+  // Rated capacity Q_allow, load moment M_load, and LMI utilization K (GOST 32575.2-2022)
+  // Допустимая грузоподъёмность Q_доп, грузовой момент M_гр и коэффициент загрузки K_з (ГОСТ 32575.2-2022)
   const kL = 1 - 0.0075 * (state.L - crane.Lmin);
   const kop = computeVarioBaseKop(state.phi);
 
